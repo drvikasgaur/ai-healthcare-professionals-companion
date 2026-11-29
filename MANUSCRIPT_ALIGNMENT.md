@@ -1,14 +1,18 @@
-# Manuscript–notebook alignment (November 2026)
+# Manuscript and notebook alignment — v1.1
 
-The 19-chapter *Artificial Intelligence Simplified for Healthcare Professionals* manuscript is **not** included in this code repository. The book-linked code reference is the [public release v1.0](https://github.com/drvikasgaur/ai-healthcare-professionals-companion/releases/tag/v1.0).
+**Book:** *Artificial Intelligence Simplified for Healthcare Professionals: From Fundamentals to Clinical Applications, Generative AI, and Hands-On Learning*  
+**Code repository:** https://github.com/drvikasgaur/ai-healthcare-professionals-companion  
+**Book-matched release:** [v1.1](https://github.com/drvikasgaur/ai-healthcare-professionals-companion/releases/tag/v1.1)
 
-| Chapter | v1.0 core demonstration | Additional printed teaching material |
+Each v1.1 notebook retains the original v1.0 core exercises and adds a **Book examples** section after them, containing the printed demonstrations in chapter order. Cached outputs in the supplied ZIP may not be retained in the GitHub notebook file; running cells in Colab regenerates them.
+
+| Chapter | v1.1 additions | Important qualification |
 |---|---|---|
-| 16 | Introductory Python, a six-row synthetic table, pandas and plotting | Separate simulated 300-appointment study |
-| 17 | Breast cancer teaching dataset, thresholds, cross-validation, small PyTorch network and synthetic-image CNN | Calibration-slope and author TensorFlow/Keras CNN code-reading examples |
-| 18 | Tokenization, temperature, TF–IDF retrieval, source-grounded prompt; optional hashing-vector Chroma | Chroma default-embedding example with its own setup and score thresholds |
-| 19 | Simulated default-deny agent, prompt-injection illustration, permutation importance, local log-odds contributions | Printed interactive approval code variant |
+| 16 | Basic Python and pandas examples; synthetic 300-appointment attendance exercise | Illustrative numbers, not hospital attendance research |
+| 17 | Calibration slope and Brier score, comparison of models, house-price prediction, CNN reading example | The TensorFlow/Keras CNN is displayed in Markdown and **not run or validated on X-rays** |
+| 18 | `tiktoken`, embeddings, temperature, Chroma retrieval with current/superseded document statuses and citation IDs | Optional downloads; Chroma scores vary by version; this is **retrieval plus prompt construction, not a complete running LLM** |
+| 19 | A safe default-deny simulated agent and global/local model explanations | Real messages and clinical actions are **never** executed; contributions are on a log-odds scale |
 
-The core notebooks have been executed successfully and the author confirmed they run in Google Colab. This verifies computational exercises, **not** clinical safety or use with patient information. The Ch18 notebook retrieves passages but does **not** query a live large language model. The Ch19 notebook sends **no real messages**.
+For precise permanent links and print instructions, see [BOOK_INTEGRATION.md](BOOK_INTEGRATION.md). The previously tagged [v1.0 release](https://github.com/drvikasgaur/ai-healthcare-professionals-companion/releases/tag/v1.0) remains unchanged.
 
-Use the exact Colab paths in [BOOK_INTEGRATION.md](BOOK_INTEGRATION.md). Do not imply that printed numeric outputs necessarily match every notebook cell or future library version.
+**Editorial note:** After the v1.1 release is published, update the final Word manuscript hyperlinks and QR codes if they still point to v1.0. Neither these notebooks nor this repository contain the copyrighted complete book manuscript.

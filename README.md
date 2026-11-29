@@ -48,5 +48,8 @@ Replace `OWNER` and `REPOSITORY` with the actual GitHub account and repository n
 See [`BOOK_INTEGRATION.md`](BOOK_INTEGRATION.md). The printed book should show a **small exact excerpt** from each notebook and direct readers to the full runnable notebook. Publication links and QR codes should only be inserted after the repository URL is verified.
 
 ## Attribution and licensing
-
-Copyright © 2026 Dr. Vikas Gaur. All rights reserved pending the author's licensing choice. A publicly readable GitHub repository does not automatically grant reuse rights. The public Wisconsin dataset retains its original attribution; third-party packages are governed by their own licenses.
+Copyright and Licensing
+Copyright © 2026 Dr. Vikas Gaur.
+The companion software and notebook code in this repository are licensed under the Apache License, Version 2.0.
+The associated book, Artificial Intelligence Simplified for Healthcare Professionals, including its manuscript, original figures, illustrations, and other separately published content, is copyrighted by Dr. Vikas Gaur. All rights reserved.
+The Apache 2.0 license for this repository does not grant permission to reproduce, distribute, or commercially publish the book.

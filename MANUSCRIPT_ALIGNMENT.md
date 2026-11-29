@@ -1,10 +1,14 @@
-# Manuscript alignment
+# Manuscript–notebook alignment (November 2026)
 
-Source manuscript: `AI_Simplified_for_Clinicians_Manuscript.docx`, author-supplied (November 2026), Chapters 16–19. The source manuscript is **not** included in this public-code package. The book title is proposed as _Artificial Intelligence Simplified for Healthcare Professionals_.
+The 19-chapter *Artificial Intelligence Simplified for Healthcare Professionals* manuscript is **not** included in this code repository. The book-linked code reference is the [public release v1.0](https://github.com/drvikasgaur/ai-healthcare-professionals-companion/releases/tag/v1.0).
 
-- Chapter 16: Python syntax, synthetic six-row table, pandas missingness, filtering and plotting.
-- Chapter 17: public Wisconsin dataset, classification and thresholds, cross-validation, clustering, neurons, small PyTorch network, and an additional synthetic-only CNN.
-- Chapter 18: tokenization, embeddings and retrieval concepts, sampling temperature, a synthetic ward handbook and a completely offline source-grounded retrieval demonstration. Unlike the prose description in the current manuscript, the core notebook does not call an actual LLM.
-- Chapter 19: default-deny simulated tool actions (fixes a manuscript example that returned `True` on every approval), and logistic regression model explanations with accurately labeled log-odds contributions.
+| Chapter | v1.0 core demonstration | Additional printed teaching material |
+|---|---|---|
+| 16 | Introductory Python, a six-row synthetic table, pandas and plotting | Separate simulated 300-appointment study |
+| 17 | Breast cancer teaching dataset, thresholds, cross-validation, small PyTorch network and synthetic-image CNN | Calibration-slope and author TensorFlow/Keras CNN code-reading examples |
+| 18 | Tokenization, temperature, TF–IDF retrieval, source-grounded prompt; optional hashing-vector Chroma | Chroma default-embedding example with its own setup and score thresholds |
+| 19 | Simulated default-deny agent, prompt-injection illustration, permutation importance, local log-odds contributions | Printed interactive approval code variant |
 
-**Editorial reconciliation required:** chapter text and printed sample outputs should be copied only after the author approves the final tested notebook version. The newer teaching examples intentionally clarify or replace a few less-safe or version-sensitive original code blocks.
+The core notebooks have been executed successfully and the author confirmed they run in Google Colab. This verifies computational exercises, **not** clinical safety or use with patient information. The Ch18 notebook retrieves passages but does **not** query a live large language model. The Ch19 notebook sends **no real messages**.
+
+Use the exact Colab paths in [BOOK_INTEGRATION.md](BOOK_INTEGRATION.md). Do not imply that printed numeric outputs necessarily match every notebook cell or future library version.

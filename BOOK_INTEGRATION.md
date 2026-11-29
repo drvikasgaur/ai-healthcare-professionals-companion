@@ -1,21 +1,33 @@
-# Linking the published companion notebooks to Chapters 16–19
+# Book integration — companion edition v1.1
 
-The repository is **public**. The author reports that all four core notebooks ran successfully in Google Colab; the repository's [v1.0 release](https://github.com/drvikasgaur/ai-healthcare-professionals-companion/releases/tag/v1.0) is published.
+The companion repository is public: https://github.com/drvikasgaur/ai-healthcare-professionals-companion
 
-## Versioned links for the printed book
-- **Chapter 16:** `notebooks/Chapter_16_Python_Basics.ipynb` — [open tagged v1.0 in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.0/notebooks/Chapter_16_Python_Basics.ipynb)
-- **Chapter 17:** `notebooks/Chapter_17_Machine_Learning.ipynb` — [open tagged v1.0 in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.0/notebooks/Chapter_17_Machine_Learning.ipynb)
-- **Chapter 18:** `notebooks/Chapter_18_Generative_AI_RAG.ipynb` — [open tagged v1.0 in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.0/notebooks/Chapter_18_Generative_AI_RAG.ipynb)
-- **Chapter 19:** `notebooks/Chapter_19_Agents_Explainability.ipynb` — [open tagged v1.0 in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.0/notebooks/Chapter_19_Agents_Explainability.ipynb)
+The published book should refer to the fixed **v1.1** release rather than the changing `main` branch. The earlier [v1.0](https://github.com/drvikasgaur/ai-healthcare-professionals-companion/releases/tag/v1.0) remains archived.
 
-Place the corresponding URL (or a QR code encoding that exact URL) in the beginning of each advanced chapter. Link the repository and v1.0 release in the copyright page and How to Use This Book. Do not use `main` for a fixed edition.
+## Chapter-specific Google Colab links
 
-## Educational correspondence (important)
-The notebooks demonstrate the **core techniques**, but some extended printed examples intentionally use separate code. Do not claim all printed blocks appear verbatim in v1.0.
+- **Chapter 16:** [Open `Chapter_16_Python_Basics.ipynb` in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.1/notebooks/Chapter_16_Python_Basics.ipynb)
+- **Chapter 17:** [Open `Chapter_17_Machine_Learning.ipynb` in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.1/notebooks/Chapter_17_Machine_Learning.ipynb)
+- **Chapter 18:** [Open `Chapter_18_Generative_AI_RAG.ipynb` in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.1/notebooks/Chapter_18_Generative_AI_RAG.ipynb)
+- **Chapter 19:** [Open `Chapter_19_Agents_Explainability.ipynb` in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.1/notebooks/Chapter_19_Agents_Explainability.ipynb)
 
-- **16:** Six-row patient table in notebook; 300-appointment attendance example in print only.
-- **17:** PyTorch synthetic CNN in notebook; extended printed calibration-slope and TensorFlow/Keras chest-X-ray code-reading demonstrations are separate.
-- **18:** Offline TF–IDF retrieval in notebook; optional Chroma hashing-vector illustration. The printed Chroma default-embedding example can download a model and has different distance thresholds. No LLM is called by the notebook.
-- **19:** Noninteractive default refusal in notebook allows unattended Run all; the book also illustrates interactive typed-YES approval. All actions are simulated and local.
+## What to insert in the manuscript
 
-Use only synthetic/public educational data. The book text and artwork are all rights reserved; repository software is Apache-2.0 (see LICENSE). Future changes should receive **a new version tag**, rather than silently changing the already cited v1.0 release.
+1. At the beginning of Chapters 16–19, give the matching Colab hyperlink (and optionally a QR code encoding the **exact v1.1 URL**).
+2. In the introductory pages, explain that these are optional, educational programming exercises needing a browser and Google account, not patient-care tools.
+3. Show concise, source-checked excerpts in print; direct readers to each notebook's **Book examples** section for the complete, runnable sequence. The Chapter 17 TensorFlow/Keras CNN is a code-reading example, not executed.
+4. Explain that code outputs may vary with current library versions, and direct readers to [requirements](requirements.txt) and [CHANGELOG.md](CHANGELOG.md).
+5. Avoid including real patient data or access credentials in educational demonstrations.
+6. Clearly distinguish the book's all-rights-reserved copyright from the repository code's Apache-2.0 license.
+
+## Verification checklist
+
+- Confirm [v1.1 release](https://github.com/drvikasgaur/ai-healthcare-professionals-companion/releases/tag/v1.1) exists and points to the intended commit on `main`.
+- Open each **tagged** link in a clean Colab session and run the notebook end-to-end.
+- Verify all four QR codes decode to the tagged links.
+- Ensure the text in the final typeset manuscript says **v1.1**, not `main` or `v1.0`, where it claims to match the printed code.
+- Preserve v1.0 and publish any later changes under another tag.
+
+## Safety notes
+
+All data are synthetic or public educational material. Chapter 18 retrieves example text but does not invoke a hosted LLM. Chapter 19 simulates messages only and refuses them by default. Neither is a validated clinical tool.

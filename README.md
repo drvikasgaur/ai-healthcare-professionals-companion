@@ -1,55 +1,52 @@
 # Artificial Intelligence Simplified for Healthcare Professionals — Companion Notebooks
 
-**Dr. Vikas Gaur** · Companion code to the optional advanced chapters (16–19) of the book.
+**Author:** Dr. Vikas Gaur  
+**Book:** *Artificial Intelligence Simplified for Healthcare Professionals*  
+**Public repository:** https://github.com/drvikasgaur/ai-healthcare-professionals-companion  
+**Book-linked release:** [v1.0](https://github.com/drvikasgaur/ai-healthcare-professionals-companion/releases/tag/v1.0)
 
-These notebooks are for **education only**. They do not provide medical advice and must never be used to make patient-specific diagnoses or treatment decisions. They contain **synthetic examples or scikit-learn's public Wisconsin Diagnostic Breast Cancer teaching dataset**, not hospital records.
+These four notebooks support the optional advanced Chapters 16–19. They are educational demonstrations, **not medical devices or clinical decision-support systems**. Only synthetic data and a publicly available teaching dataset are used.
 
-## Notebook contents
+## Open the published notebooks in Google Colab
 
-| Chapter | Notebook | What you learn |
+| Chapter | Filename | Frozen Colab link |
 |---|---|---|
-| 16 | [`Chapter_16_Python_Basics.ipynb`](notebooks/Chapter_16_Python_Basics.ipynb) | Python, pandas, synthetic healthcare data, charts |
-| 17 | [`Chapter_17_Machine_Learning.ipynb`](notebooks/Chapter_17_Machine_Learning.ipynb) | Classification, thresholds, cross-validation, clustering, neural networks |
-| 18 | [`Chapter_18_Generative_AI_RAG.ipynb`](notebooks/Chapter_18_Generative_AI_RAG.ipynb) | Tokens, temperature, retrieval, source-linked RAG prompts, optional Chroma |
-| 19 | [`Chapter_19_Agents_Explainability.ipynb`](notebooks/Chapter_19_Agents_Explainability.ipynb) | Default-deny agent approvals, permutation importance, local log-odds |
+| 16 | [Chapter_16_Python_Basics.ipynb](notebooks/Chapter_16_Python_Basics.ipynb) | [Open v1.0 in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.0/notebooks/Chapter_16_Python_Basics.ipynb) |
+| 17 | [Chapter_17_Machine_Learning.ipynb](notebooks/Chapter_17_Machine_Learning.ipynb) | [Open v1.0 in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.0/notebooks/Chapter_17_Machine_Learning.ipynb) |
+| 18 | [Chapter_18_Generative_AI_RAG.ipynb](notebooks/Chapter_18_Generative_AI_RAG.ipynb) | [Open v1.0 in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.0/notebooks/Chapter_18_Generative_AI_RAG.ipynb) |
+| 19 | [Chapter_19_Agents_Explainability.ipynb](notebooks/Chapter_19_Agents_Explainability.ipynb) | [Open v1.0 in Colab](https://colab.research.google.com/github/drvikasgaur/ai-healthcare-professionals-companion/blob/v1.0/notebooks/Chapter_19_Agents_Explainability.ipynb) |
 
-## Running with Google Colab
+1. Select a **v1.0 Colab link** (a Google account may be required).
+2. In Colab select **Runtime → Run all**. The core lessons need only CPU.
+3. To retain your own changes, select **File → Save a copy in Drive**. This does not modify GitHub's v1.0 release.
 
-1. Open [Google Colab](https://colab.research.google.com/).
-2. Select **File → Upload notebook** and choose one of the `.ipynb` files, or use **GitHub** after the repository is published.
-3. Select **Runtime → Run all**. CPU is sufficient for the core examples.
-4. Read the safety notices and explanatory markdown before modifying any code.
+The printed book uses **v1.0** rather than the changing `main` branch. GitHub provides source-code ZIP/tar archives automatically on the [release page](https://github.com/drvikasgaur/ai-healthcare-professionals-companion/releases/tag/v1.0).
 
-After this repository is published, the Colab launch link for each file will be:
+## What the companion contains
 
-`https://colab.research.google.com/github/OWNER/REPOSITORY/blob/main/notebooks/NOTEBOOK_FILE.ipynb`
+| Chapter | Tested notebook core | Additional printed example |
+|---|---|---|
+| 16 | Python; six-row synthetic pandas data; missing values, CSV and plotting | 300-appointment attendance simulation (standalone) |
+| 17 | Classification, thresholds, validation, neural networks and a **synthetic** PyTorch CNN | Extended calibration slope and TensorFlow/Keras chest-X-ray code-reading example |
+| 18 | Offline TF–IDF retrieval, source-grounded prompt construction; optional Chroma hashing vectors | Longer Chroma example using a default embedding model with different distances |
+| 19 | Default-deny simulated agent actions and explainability on log-odds scale | Printed interactive approval simulation, also without real external actions |
 
-Replace `OWNER` and `REPOSITORY` with the actual GitHub account and repository names. **Do not print these placeholders in the book.**
+**The notebooks reproduce core teaching concepts but are not exact copies of every printed code block.** See [Manuscript alignment](MANUSCRIPT_ALIGNMENT.md) and [Book integration](BOOK_INTEGRATION.md). Chapter 18's notebook **does not call a hosted LLM or generate medical advice**.
 
-## Environment
+## Environment and safe use
 
-- Python 3.10+ (tested here with Python 3.13; Colab Python versions may vary)
-- Core packages: `numpy`, `pandas`, `matplotlib`, `scikit-learn`, `torch`
-- Optional Chapter 18: `tiktoken`, `chromadb` (install separately in Colab if desired)
-- No paid subscriptions, hosted AI models, API keys, personal health information, or GPU access are needed for core exercises.
+- Core libraries: NumPy, pandas, Matplotlib, scikit-learn and PyTorch. Optional: `tiktoken`, `chromadb`.
+- No paid API keys, GPU, or real patient data are required for the core exercises.
+- Never upload identifiable/confidential patient information to GitHub or an unapproved cloud notebook.
+- Numerical model outputs are **teaching demonstrations**, not patient-specific probabilities, verified guidelines, or instructions for treatment.
+- Chapter 19 never transmits messages, modifies records, or places clinical orders; simulated consequential actions are denied by default.
 
-`requirements.txt` contains reproducible version ranges for local use. The `tests` folder contains a basic notebook run check.
+See [Verification report](VERIFICATION_REPORT.md) and `requirements.txt` for further detail.
 
-## Rules for safe use
+## Copyright and licensing
 
-- Never upload identifiable or confidential patient data to a public GitHub repository or unapproved cloud notebook.
-- Never interpret numerical predictions in these examples as diagnostic probabilities for a patient.
-- No part of the synthetic sepsis/ward policy or agent demonstration is a real clinical guideline.
-- Chapter 19's agent **does not transmit messages, modify records, or request medical orders**. Important simulated actions are denied by default.
-- Check local institutional policies and current clinical guidance before any real application.
-
-## Reusing code in the printed book
-
-See [`BOOK_INTEGRATION.md`](BOOK_INTEGRATION.md). The printed book should show a **small exact excerpt** from each notebook and direct readers to the full runnable notebook. Publication links and QR codes should only be inserted after the repository URL is verified.
-
-## Attribution and licensing
-Copyright and Licensing
 Copyright © 2026 Dr. Vikas Gaur.
-The companion software and notebook code in this repository are licensed under the Apache License, Version 2.0.
-The associated book, Artificial Intelligence Simplified for Healthcare Professionals, including its manuscript, original figures, illustrations, and other separately published content, is copyrighted by Dr. Vikas Gaur. All rights reserved.
-The Apache 2.0 license for this repository does not grant permission to reproduce, distribute, or commercially publish the book.
+
+**The companion software and notebooks in this repository are licensed under the Apache License, Version 2.0** (see [LICENSE](LICENSE)); reuse is subject to that license. The Wisconsin diagnostic breast-cancer dataset and third-party libraries retain their own terms.
+
+**The separately published book's prose, figures, illustrations and cover are © 2026 Dr. Vikas Gaur, all rights reserved.** The repository's Apache-2.0 software license does not grant permission to reproduce those separately published book materials. Where Apache-licensed code appears in the book, its applicable code-license conditions remain in force.
